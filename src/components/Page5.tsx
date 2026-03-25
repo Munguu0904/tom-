@@ -1,5 +1,5 @@
 import React from "react";
-// Чиний төслүүдийн дата энд байгаа гэж үзлээ
+
 import { projects } from "../data/stack/projects";
 
 interface Project {
@@ -12,7 +12,6 @@ interface Project {
 
 export const Page5 = () => {
   return (
-    /* Секцийн дэвсгэр: Figma-ийн хамгийн гүн бараан gray-950 */
     <section className="bg-white dark:bg-gray-950 py-24 px-4 sm:px-8 transition-colors duration-300">
       <div className="max-w-[1280px] mx-auto">
         {/* Толгой хэсэг */}
@@ -25,17 +24,14 @@ export const Page5 = () => {
           </p>
         </div>
 
-        {/* Төслүүдийн жагсаалт */}
         <div className="flex flex-col gap-12 md:gap-24">
           {(projects as Project[]).map((project, index) => (
             <div
               key={index}
-              /* Figma дээрх alternate layout: index % 2-оор зүүн, баруун талыг сольно */
               className={`flex flex-col ${
                 index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
               } bg-white dark:bg-gray-900 rounded-2xl shadow-md dark:shadow-none overflow-hidden border border-transparent dark:border-gray-800 transition-all`}
             >
-              {/* Зүүн/Баруун тал: Төслийн зураг */}
               <div className="flex-1 bg-gray-50 dark:bg-gray-800 p-8 md:p-12 flex items-center justify-center border-b md:border-b-0 md:border-r dark:border-gray-700">
                 <img
                   src={project.image}
@@ -44,7 +40,6 @@ export const Page5 = () => {
                 />
               </div>
 
-              {/* Баруун/Зүүн тал: Төслийн тайлбар */}
               <div className="flex-1 p-8 md:p-12 flex flex-col justify-center">
                 <h3 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-6">
                   {project.title}
@@ -53,7 +48,6 @@ export const Page5 = () => {
                   {project.description}
                 </p>
 
-                {/* Технологийн тагууд */}
                 <div className="flex flex-wrap gap-2 mb-8">
                   {project.tags.map((tag, i) => (
                     <span
@@ -65,7 +59,6 @@ export const Page5 = () => {
                   ))}
                 </div>
 
-                {/* Линк icon (External Link) */}
                 <a
                   href={project.link}
                   target="_blank"

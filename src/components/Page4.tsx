@@ -10,12 +10,10 @@ interface Experience {
 
 export const Page4 = () => {
   return (
-    /* 1. Секцийн дэвсгэр: Figma-ийн үндсэн бараан gray-900 */
     <section className="bg-gray-50 dark:bg-gray-900 py-24 px-4 sm:px-8 transition-colors duration-300">
       <div className="max-w-[1280px] mx-auto">
         {/* Толгой хэсэг */}
         <div className="flex flex-col items-center mb-12">
-          {/* Badge: Дэвсгэрээсээ ялгарах арай цайвар gray-800 */}
           <span className="bg-gray-200 dark:bg-gray-800 text-gray-600 dark:text-gray-300 px-5 py-1 rounded-xl text-sm font-medium mb-4">
             Experience
           </span>
@@ -37,12 +35,10 @@ export const Page4 = () => {
                 <img
                   src={exp.logo}
                   alt={`${exp.role} logo`}
-                  /* Зарим лого dark mode дээр харагдахгүй бол dark:invert ашиглаарай */
                   className="w-full h-auto object-contain"
                 />
               </div>
 
-              {/* Агуулга хэсэг */}
               <div className="flex-1 order-3 md:order-2">
                 <h3 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-4">
                   {exp.role}
@@ -56,7 +52,6 @@ export const Page4 = () => {
                 </ul>
               </div>
 
-              {/* Огноо хэсэг */}
               <div className="order-2 md:order-3 text-gray-700 dark:text-gray-300 whitespace-nowrap pt-1 font-medium">
                 {exp.date}
               </div>
