@@ -1,4 +1,4 @@
-import { skiils } from "@/pages/stack/skill";
+import { skiils } from "@/data/stack/skill";
 
 export const Page3 = () => {
   return (

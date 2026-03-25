@@ -1,5 +1,5 @@
 import React from "react";
-import { experiences } from "../pages/stack/experiences";
+import { experiences } from "../data/stack/experiences";
 
 interface Experience {
   logo: string;

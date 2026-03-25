@@ -1,6 +1,6 @@
 import React from "react";
 // Чиний төслүүдийн дата энд байгаа гэж үзлээ
-import { projects } from "../pages/stack/projects";
+import { projects } from "../data/stack/projects";
 
 interface Project {
   image: string;
